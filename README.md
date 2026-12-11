@@ -223,6 +223,6 @@ Bu proje bir öğrenci projesi olduğundan bazı sınırlılıkları vardır; ge
 
 ## 👤 Hazırlayan
 
-**Ad Soyad:** _…_  
-**Ders / Okul:** _…_  
-**İletişim:** _…_
+**Ad Soyad:** _Emre Budak_  
+**Ders / Okul:** _Burdur Mehmet Akif Ersoy Üniversitesi_  
+**İletişim:** _esnb06@gmail.com_
